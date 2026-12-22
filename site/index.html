@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>词星 · 词汇量智能测评</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- ============ 首页 ============ -->
+  <div id="page-home" class="page">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#/">
+          <span class="brand-mark">词</span>
+          <span class="brand-text">词星<span class="brand-sub">智能词汇测评</span></span>
+        </a>
+        <nav class="site-nav">
+          <a href="#/">首页</a>
+          <a href="#/intro">产品优势</a>
+          <a href="#/test" class="nav-cta">开始测评</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="hero-badge">10 分钟 · 快速摸清词汇水平</div>
+          <h1>你的词汇量<br /><em>到底有多少？</em></h1>
+          <p class="hero-desc">科学分级测评，精准定位词汇水平。<br />50 道精选题，10 分钟给出专属词汇量报告与学习建议。</p>
+          <div class="hero-actions">
+            <a href="#/test" class="btn btn-primary btn-lg">免费开始测评 <span class="arrow">→</span></a>
+            <a href="#/intro" class="btn btn-ghost btn-lg">了解测评</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>50</strong><span>精选题目</span></div>
+            <div><strong>3</strong><span>难度分级</span></div>
+            <div><strong>10<span class="unit">min</span></strong><span>测评时长</span></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="mock-card">
+            <div class="mock-card-top"><span class="mock-dot"></span> 词汇量测评报告</div>
+            <div class="mock-score">
+              <span class="mock-label">你的估算词汇量</span>
+              <strong id="heroScore">3,280</strong><span class="mock-unit">词</span>
+            </div>
+            <div class="mock-bar"><i style="width:68%"></i></div>
+            <div class="mock-level">相当于 <b>高中</b> 水平</div>
+            <div class="mock-lines">
+              <span></span><span style="width:88%"></span><span style="width:72%"></span>
+            </div>
+          </div>
+          <div class="float-chip chip-a">✓ 科学分级</div>
+          <div class="float-chip chip-b">✓ 即时报告</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="intro" class="section features">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">WHY CHOOSE US</span>
+          <h2>为什么选择词星测评</h2>
+          <p>不靠感觉 estimating，用数据说话</p>
+        </div>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <div class="feature-icon icon-1">📊</div>
+            <h3>科学分级</h3>
+            <p>按小学、初中、高中三档词库分层出题，题目难度与年级精准匹配。</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon icon-2">⚡</div>
+            <h3>快速高效</h3>
+            <p>每题 15 秒，50 题约 10 分钟完成，即时生成你的专属词汇量报告。</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon icon-3">🎯</div>
+            <h3>精准建议</h3>
+            <p>根据答题表现给出词汇水平评估与针对性学习建议，查漏补缺更高效。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section steps">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">HOW IT WORKS</span>
+          <h2>三步完成测评</h2>
+        </div>
+        <div class="steps-grid">
+          <div class="step"><span class="step-num">01</span><h3>选择年级</h3><p>选择你所在的学段，匹配对应难度词库</p></div>
+          <div class="step"><span class="step-num">02</span><h3>开始答题</h3><p>50 道选择题，认得的单词选出正确释义</p></div>
+          <div class="step"><span class="step-num">03</span><h3>查看报告</h3><p>填写信息后查看词汇量报告与学习建议</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container cta-inner">
+        <div><h2>准备好了解自己的词汇水平了吗？</h2><p>现在开始，10 分钟后见分晓。</p></div>
+        <a href="#/test" class="btn btn-white btn-lg">立即测评 →</a>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2026 词星 · 词汇量智能测评</p>
+        <p class="footer-note">本站为学习研究用途的演示项目，题库数据与测评算法为逆向复现实现。</p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ============ 测评页 ============ -->
+  <div id="page-test" class="page" style="display:none">
+
+    <!-- 引导页 -->
+    <section id="test-intro" class="test-intro">
+      <header class="test-header">
+        <div class="container test-header-inner">
+          <a class="brand brand-light" href="#/"><span class="brand-mark">词</span><span class="brand-text">词星</span></a>
+          <button class="btn-exit" id="btnExit">退出</button>
+        </div>
+      </header>
+      <div class="container test-intro-body">
+        <div class="test-intro-copy">
+          <span class="intro-tag">词汇量测评</span>
+          <h2>10 分钟快速<br />摸清词汇水平</h2>
+          <ul class="intro-points">
+            <li><span>✓</span> 50 道精选题，科学评估词汇量</li>
+            <li><span>✓</span> 每题 15 秒，认得的单词选出正确释义</li>
+            <li><span>✓</span> 不认识的可以跳过，专注会的部分</li>
+          </ul>
+        </div>
+        <div class="grade-select">
+          <h3>请选择你的年级</h3>
+          <div class="grade-options" id="gradeOptions">
+            <button class="grade-opt" data-level="1"><span class="grade-emoji">🌱</span><b>小学</b><small>基础词汇</small></button>
+            <button class="grade-opt" data-level="2"><span class="grade-emoji">📚</span><b>初中</b><small>进阶词汇</small></button>
+            <button class="grade-opt" data-level="3"><span class="grade-emoji">🎓</span><b>高中</b><small>高阶词汇</small></button>
+          </div>
+          <button class="btn btn-primary btn-lg btn-block" id="btnStart" disabled>开始测评</button>
+          <p class="grade-tip" id="gradeTip">请先选择年级</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 答题区 -->
+    <section id="test-quiz" class="test-quiz" style="display:none">
+      <header class="quiz-header">
+        <div class="container quiz-header-inner">
+          <span class="quiz-progress-text"><b id="qIndex">1</b> / 50</span>
+          <div class="quiz-timer-wrap"><div class="quiz-timer" id="quizTimer"></div><span id="timerText">15</span></div>
+          <span class="quiz-score">答对 <b id="qCorrect">0</b></span>
+        </div>
+      </header>
+      <div class="container quiz-body">
+        <div class="quiz-question-card">
+          <div class="quiz-word" id="quizWord">apple</div>
+          <button class="audio-btn" id="audioBtn" title="播放读音">🔊</button>
+          <div class="quiz-hint">选出这个单词的正确释义</div>
+          <div class="quiz-options" id="quizOptions"></div>
+          <div class="quiz-footer">
+            <button class="btn-skip" id="btnSkip">跳过</button>
+            <span class="key-tip">点击选项或按 <kbd>回车</kbd> 作答 · <kbd>1-4</kbd> 快速选择</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 留资弹层 -->
+    <div id="leadModal" class="modal-mask" style="display:none">
+      <div class="lead-modal">
+        <button class="modal-close" id="modalClose">×</button>
+        <h3>测评完成！</h3>
+        <p class="lead-tip">填写信息后，即可查看你的专属词汇量报告</p>
+        <form id="leadForm" class="lead-form">
+          <div class="form-row">
+            <label>姓名</label><input name="name" placeholder="请输入姓名" required />
+            <label>年级</label>
+            <select name="grade" required>
+              <option value="">请选择</option>
+              <option>初一</option><option>初二</option><option>初三</option>
+              <option>高一</option><option>高二</option><option>高三</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label>手机号</label><input name="phone" placeholder="请输入手机号" pattern="^1[3-9]\d{9}$" required />
+            <label>验证码</label>
+            <div class="verify-wrap">
+              <input name="verify" placeholder="验证码" required />
+              <button type="button" class="btn-verify" id="btnVerify">获取验证码</button>
+            </div>
+          </div>
+          <div class="form-row">
+            <label>学校</label><input name="school" placeholder="请输入学校名称" required />
+            <label>地区</label><input name="region" placeholder="如：北京市 海淀区" />
+          </div>
+          <div class="verify-hint" id="verifyHint" style="display:none"></div>
+          <button type="submit" class="btn btn-primary btn-lg btn-block">提交并查看报告</button>
+        </form>
+        <p class="lead-privacy">🔒 信息仅用于生成本次测评报告，我们不会向第三方披露。</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ 报告页 ============ -->
+  <div id="page-report" class="page" style="display:none">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#/"><span class="brand-mark">词</span><span class="brand-text">词星</span></a>
+        <a href="#/" class="btn btn-ghost">返回官网</a>
+      </div>
+    </header>
+    <div class="container report-body">
+      <div class="report-hero">
+        <span class="report-eyebrow">你的词汇量测评报告</span>
+        <div class="report-main-score">
+          <div class="report-score-num"><strong id="rWordRange">0</strong><span>词</span></div>
+          <div class="report-level-badge">相当于 <b id="rWordLevel">—</b> 水平</div>
+        </div>
+        <p class="report-correct">本次测评答对 <b id="rCorrect">0</b> / 50 题</p>
+      </div>
+
+      <div class="report-card">
+        <div class="report-card-title"><span>📏</span> 词汇量刻度</div>
+        <div class="scale-wrap">
+          <div class="scale-bar">
+            <div class="scale-standard" id="scaleStandard"></div>
+            <div class="scale-user" id="scaleUser"><span id="scaleUserText">0</span></div>
+          </div>
+          <div class="scale-ticks" id="scaleTicks"></div>
+        </div>
+        <div class="scale-legend">
+          <span><i class="dot dot-standard"></i><span id="legendLevel">—</span>参考词量</span>
+          <span><i class="dot dot-user"></i>你的估算词汇量</span>
+        </div>
+      </div>
+
+      <div class="report-card">
+        <div class="report-card-title"><span>📝</span> 测评结果</div>
+        <p class="report-text" id="rResult">—</p>
+      </div>
+      <div class="report-card">
+        <div class="report-card-title"><span>🔍</span> 测评分析</div>
+        <p class="report-text" id="rAnalysis">—</p>
+      </div>
+      <div class="report-card">
+        <div class="report-card-title"><span>💡</span> 学习建议</div>
+        <ul class="report-suggest" id="rSuggest"></ul>
+      </div>
+
+      <div class="report-actions">
+        <a href="#/test" class="btn btn-primary btn-lg">再测一次</a>
+        <a href="#/" class="btn btn-ghost btn-lg">返回官网</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <script src="js/data.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
